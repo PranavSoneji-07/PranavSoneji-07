@@ -25,7 +25,7 @@
 
 ---
 
-## Tech Stack
+## Technical Stack
 
 **Languages**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -61,14 +61,14 @@
 
 ---
 
-## Certifications & Highlights
+## Research & Credentials
 
-- **Oracle Cloud Infrastructure (OCI) Foundations Associate**
-- **National Finalist (Top 10 / 1,800+)** — MOSIP Decode Hackathon, IIT Madras
-- **ICMLDE 2026 Manuscript (Under Review)** — Noise-Robust Spiking Neural Networks via SNR-Based Synaptic Pruning
+- **Manuscript Under Review — ICMLDE 2026:** *Signal-to-Noise Ratio Based Post-Training Synaptic Pruning for Noise-Robust SNNs*
+- **Certification:** Oracle Cloud Infrastructure (OCI) Foundations Associate
+- **Honors:** National Finalist (Top 10 / 1,800+) — MOSIP Decode Hackathon, IIT Madras
 
 ---
 
-## Connect
+## Contact
 
-[![Email](https://img.shields.io/badge/Email-pranavsoneji1025%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pranavsoneji1025@gmail.com)
+[![Email](https://img.shields.io/badge/Email-pranavsoneji1025%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white)](mailto:pranavsoneji1025@gmail.com)
